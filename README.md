@@ -1,7 +1,7 @@
 <p align="center">
   <img src="wastebasket.png" width="100" />
 </p>
-<h1 align="center">Open Slop</h1>
+<h1 align="center">Close Slop</h1>
 
 Because your repository isn't a training ground for prompt engineers.
 
