@@ -1,5 +1,5 @@
-<p align="center" style="font-size: 100px;">
-  🗑️
+<p align="center">
+  <img src="wastebasket.png" width="100" />
 </p>
 <h1 align="center">Open Slop</h1>
 
