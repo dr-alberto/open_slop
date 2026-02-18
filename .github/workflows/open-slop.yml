@@ -1,0 +1,22 @@
+name: Open Slop
+
+on:
+  pull_request:
+    types: [opened]
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    name: Analyze PR
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Run Open Slop Analysis
+        uses: ./
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,16 @@
+name: 'Open Slop'
+description: "Because your repository isn't a training ground for prompt engineers"
+author: 'A human contributor'
+branding:
+  icon: 'search'
+  color: 'blue'
+
+inputs:
+  github-token:
+    description: 'GitHub token for API access'
+    required: true
+    default: ${{ github.token }}
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'

@@ -1,0 +1,26 @@
+{
+  "name": "open-slop",
+  "version": "1.0.0",
+  "description": "Because your repository isn't a training ground for prompt engineers.",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "ncc build src/index.js -o dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1"
+  },
+  "keywords": [
+    "github",
+    "github-action",
+    "pull-request",
+    "spam-detection",
+    "code-quality"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0"
+  }
+}
