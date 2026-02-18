@@ -19,6 +19,10 @@ When a PR is opened, Open Slop instantly acts as a BS-detector and leaves a sing
 
 Stop manually reviewing hallucinations. Let Open Slop separate the real contributors from the resume-farmers.
 
+<p align="center">
+  <img src="example.png" />
+</p>
+
 ## Usage
 
 Add this to your repository's `.github/workflows/open-slop.yml`:
